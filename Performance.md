@@ -16,7 +16,7 @@ This page will show how to use CaptchaN in a perf-friendly way.
 
 ### Color
 
-## File format of image
+## Image Format
 
 ## Web API sample
 
