@@ -1,7 +1,8 @@
 [CaptchaN-DI-Microsoft-SvgUrl]: https://img.shields.io/nuget/v/CaptchaN.DI.Microsoft.svg
 [CaptchaN-DI-Microsoft-NugetUrl]: https://www.nuget.org/packages/CaptchaN.DI.Microsoft
 
-Now only the default container of .NET is supported. But it's not difficult to deal with others like Autofact, etc.. Contributions are welcomed.
+Now only the default container of .NET is supported. But it's not difficult to deal with others like Autofact, etc.. 
+Contributions are welcomed.
 
 ## CaptchaN.DI.Microsoft
 
