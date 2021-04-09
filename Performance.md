@@ -34,7 +34,7 @@ One bubble is a circular. The value is recommended to be less or equal than `6`.
 
 It will create extra smaller code-chars as interference if the value is above zero. The perf depends on the count you decide and the fonts you provide. Normally, the value should be less or equal than `6`.
 
-It won't use the `ICodeTextGenerator`.Instead, it uses internal codes to random `char`s from the range of `a-z`/`A-Z`/`0-9`.
+It won't use the `ICodeTextGenerator`. Instead, it uses internal codes to random chars from the range of `a-z`/`A-Z`/`0-9`.
 
 ### Color
 
