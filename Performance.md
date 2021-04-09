@@ -32,7 +32,25 @@ One bubble is a circular. The value is recommended to be less or equal than `6`.
 
 ### Interfer Chars
 
-The lib will create extra smaller code-chars as interference if the value is above zero. The perf depends on the count you decide and the fonts you provide. Normally, the value should be less or equal than `6`.
+It will create extra smaller code-chars as interference if the value is above zero. The perf depends on the count you decide and the fonts you provide. Normally, the value should be less or equal than `6`.
+
+It won't use the `ICodeTextGenerator`, and instead, it uses the internal codes below,
+
+``` C#
+char RandomChar()
+{
+     int ascii = random.Next(48, 110);
+     if (ascii >= 84)// a - z
+     {
+          return (char)(ascii + 13);
+     }
+     if (ascii >= 58)// A - Z
+     {
+          return (char)(ascii + 7);
+     }
+     return (char)ascii;// 0 - 9
+}
+```
 
 ### Color
 
