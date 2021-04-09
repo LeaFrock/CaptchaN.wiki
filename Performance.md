@@ -56,7 +56,13 @@ If you just want to use a Black-White mode, or you want to use your own implemen
 
 ## Image Format
 
+For captcha use, `Jpeg` format is better than `Png` because of smaller image file size. `Jpeg` is enough for humankind, although `Png` looks clearer.
+
 ## CodeTextGenerator
+
+The length of code text for captcha should always be short. 
+
+So the default `CodeTextGenerator` uses ['stackalloc'](https://docs.microsoft.com/zh-cn/dotnet/csharp/language-reference/operators/stackalloc) in order to reduce heap memory use and GC pressure. It's best to take advantage of that if you want to implement your own one.
 
 ## Web API sample
 
