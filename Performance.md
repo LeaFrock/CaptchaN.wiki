@@ -22,19 +22,27 @@ Certainly, smaller per image is, faster the lib generates.
 
 The count of points takes a relatively lower cost than other elements. But the value is still recommended to be less or equal than `20`.
 
+![Point Demo](https://github.com/LeaFrock/CaptchaN/blob/main/Images/point.jpeg)
+
 ### Line
 
 The first line must be *Bezier Curve* for the ultimate effect, and the others are straight lines for reducing cost. The value is recommended to be less or equal than `4`.
 
+![Line Demo](https://github.com/LeaFrock/CaptchaN/blob/main/Images/line.jpeg)
+
 ### Bubble
 
 One bubble is a circular. The value is recommended to be less or equal than `6`.
+
+![Bubble Demo](https://github.com/LeaFrock/CaptchaN/blob/main/Images/bubble.jpeg)
 
 ### Interfer Chars
 
 It will create extra smaller code-chars as interference if the value is above zero. The perf depends on the count you decide and the fonts you provide. Normally, the value should be less or equal than `6`.
 
 It won't use the `ICodeTextGenerator`. Instead, it uses internal codes to random chars from the range of `a-z`/`A-Z`/`0-9`.
+
+![IC Demo](https://github.com/LeaFrock/CaptchaN/blob/main/Images/interferchar.jpeg)
 
 ### Color
 
@@ -43,6 +51,8 @@ If you just want to use a Black-White mode, or you want to use your own implemen
 * Black-White mode can reduce the cost of random
 
 * The count of color-kinds normally has little effect on the average size of image files
+
+![BW Demo](https://github.com/LeaFrock/CaptchaN/blob/main/Images/blackwhite.jpeg)
 
 ## Image Format
 
