@@ -66,5 +66,5 @@ So the default `CodeTextGenerator` uses ['stackalloc'](https://docs.microsoft.co
 
 ## Web API sample
 
-The [Web API sample](https://github.com/LeaFrock/CaptchaN/tree/main/Samples/CaptchaN.WebApi) will produce an image with a size around `3K` each call. And intervals of most calls are around `5ms` at `localhost` environment. It should be a good reference to take.
+The [Web API sample](https://github.com/LeaFrock/CaptchaN/tree/main/Samples/CaptchaN.WebApi) will produce an image with a size around `3K` each call. And intervals of most calls are around `5ms` on the `localhost` environment. It should be a good reference to take.
 
