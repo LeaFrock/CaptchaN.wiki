@@ -67,5 +67,5 @@ The length of code text for captcha should always be short (between `4` ~ `8`). 
 
 ## Web API sample
 
-The [Web API sample](https://github.com/LeaFrock/CaptchaN/tree/main/Samples/CaptchaN.WebApi) will produce an image with a size around `3K` each call. And intervals of most calls are around `5ms` on the `localhost` environment. It should be a good reference to take.
+The [Web API sample](https://github.com/LeaFrock/CaptchaN/tree/main/Samples/CaptchaN.WebApi) will produce a largest image with a size around `4K` each call. And intervals of most calls are around `5ms` on the `localhost` environment. It should be a good reference to take.
 
