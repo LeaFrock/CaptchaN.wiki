@@ -8,6 +8,15 @@ You need to provide your own font files(`*.ttf`). Normally the fonts take little
 
 * The size/count of font files affects the memory use. 
 
+### Configuration Note
+
+Due to the diversity and complexity of font files (glyph metrics, baseline, weight, etc.), CaptchaN requires developers to manually set the font max size and the random offset ranges (left & top) for each character relative to its drawing origin.
+
+Automatic calculation may sound appealing, yet it brings complicated measurement parsing, cross-platform compatibility, and DPI-scaling logic, which increases maintenance cost and hurts runtime performance.
+
+**Recommended approach**: experiment locally with the included Samples project, find the optimal “font max size + offset” values that yield the best visual result, then copy those values to your production config. This guarantees a consistent CAPTCHA appearance across different fonts.
+
+
 ## PaintConfig
 
 ### Width/Height
